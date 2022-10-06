@@ -7,11 +7,12 @@
    
         
 <h2>You're invited!
-<p>  </p>
-
-
-
-
+<h3> To something!
+<p> The details
+<ul>
+<li> Not sure
+<li> No idea
+<li> Please help
 
 
 
